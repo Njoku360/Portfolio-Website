@@ -270,6 +270,16 @@ input, select, textarea {
 		}
 
 		@media screen and (max-width: 736px) {
+				.hero-actions,
+				.project-actions {
+					flex-direction: column;
+				}
+
+				.hero-actions .button,
+				.project-actions .button {
+					width: 100%;
+					max-width: none;
+				}
 
 			.container {
 				width: 100%;
@@ -1929,6 +1939,60 @@ input, select, textarea {
 				margin-bottom: 0.5em;
 			}
 
+			.project-image {
+				display: block;
+				margin-bottom: 1.25em;
+			}
+
+			.project-image .image {
+				aspect-ratio: 16 / 10;
+				object-fit: cover;
+				border-radius: 6px;
+			}
+
+			.tech-list,
+			.hero-actions,
+			.project-actions {
+				list-style: none;
+				padding-left: 0;
+			}
+
+			.tech-list {
+				display: flex;
+				flex-wrap: wrap;
+				justify-content: center;
+				gap: 0.5em;
+				margin: 1.25em 0;
+			}
+
+			.tech-list li {
+				border: 1px solid #ddd;
+				border-radius: 999px;
+				font-size: 0.85em;
+				font-weight: 700;
+				padding: 0.25em 0.75em;
+			}
+
+			.hero-tech {
+				justify-content: flex-start;
+				margin: 1em 0 1.5em;
+			}
+
+			.hero-actions,
+			.project-actions {
+				display: flex;
+				justify-content: center;
+				gap: 0.75em;
+				margin: 1.25em 0 0;
+			}
+
+			.project-actions .button {
+				margin: 0;
+				max-width: none;
+				padding-left: 1em;
+				padding-right: 1em;
+			}
+
 		.box.style2 h3 {
 			margin-bottom: 0.25em;
 		}
@@ -2023,6 +2087,7 @@ input, select, textarea {
 			}
 
 			.wrapper.style4 form input[type=text],
+			.wrapper.style4 form input[type=email],
 			.wrapper.style4 form input[type=password],
 			.wrapper.style4 form select,
 			.wrapper.style4 form textarea {
@@ -2031,6 +2096,7 @@ input, select, textarea {
 			}
 
 				.wrapper.style4 form input[type=text]:focus,
+				.wrapper.style4 form input[type=email]:focus,
 				.wrapper.style4 form input[type=password]:focus,
 				.wrapper.style4 form select:focus,
 				.wrapper.style4 form textarea:focus {
